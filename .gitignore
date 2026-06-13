@@ -1,0 +1,11 @@
+# Exclude large docker image tarballs
+aceh-landwatch.tar
+
+# R specific files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Excel temporary files
+~$*.xlsx
