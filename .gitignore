@@ -9,3 +9,7 @@ aceh-landwatch.tar
 
 # Excel temporary files
 ~$*.xlsx
+
+# Shinyapps.io / Posit Connect deployment configurations
+rsconnect/
+manifest.json
